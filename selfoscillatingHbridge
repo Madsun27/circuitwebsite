@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <h1> 4 transistor Self clocked H bridge circuit for turning DC to AC</h1>
+</head>
+<body>
+  <p> This circuit could be used to drive a transformer or a piezo or anything that needs an AC square wave.
+  
+</body>
