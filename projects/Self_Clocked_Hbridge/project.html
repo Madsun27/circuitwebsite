@@ -2,28 +2,51 @@
 <html lang="en">
   <body>
     <h1> Self clocked H bridge</h1>
-    <img
-  src="images/Screenshot from 2026-12-20 00-18-03.png"
-  alt="figure 1"
-  <p> This circuit is a modified version of the astable bjt multivibrator circuit modified so that it could drive a transformer, piezo, or anything that needs AC current. it outputs a very clean square wave. What makes this design unique is that it uses only 4 transistors and the high side is bootstrapped.</p>
-  style="width: 100vw; max-width: 100%; height: auto;"
->
+    <figure>
+  <img src="images/Screenshot%20from%202026-12-20%2000-18-03.png"
+       alt="Circuit diagram"
+       style="width: 100%; height: auto;">
+  <figcaption>Fig. 1: Circuit diagram</figcaption>
+</figure>
 
-    <div style="display: flex; gap: 12px; flex-wrap; wrap;">
-    <img
-  src="images/Testresult1.jpg"
-  alt="I breadboarded it"
-  style="width: 25vw; max-width: 100%; height: auto;"
->
-    <img
-  src="images/testresult2.jpg"
-  alt="I breadboarded it"
-  style="width: 25vw; max-width: 100%; height: auto;"
->
+<br>
+<p> This circuit is a modified version of the astable bjt multivibrator circuit modified so that it could drive a 
+  transformer, piezo, or anything that needs AC current. it outputs a very clean square wave. What makes this design unique is that it uses only 4 transistors and the high side is bootstrapped.</p>
+<br>
+<p> these are the simulation graphs. I am using a 10 ohm resistor as a load</p>
+  <figure style="width: 25vw; margin: 0;">
+      <img src="images/Screenshot from 2026-12-20 00-48-24.png"
+          alt="simulation test results"
+          style="width: 200%; height: auto;">
+      <figcaption>Fig. 2: simulation results</figcaption>
+  </figure>
+  <p>
+    I did real world tests using a 5V power supply and a transformer which I wound for a load which would be in series with a capacitor.
+    I used a few blue blue box capacitors as seen in fig 2.
+    In these tests i used a transformer as a load with about 8 turns on the primary and i put a bunch of turns on the secondary on a toroid. 
+    you can see the transformer in (fig. 4) The output waveforms on the oscilloscope(fig. 5) looked cleaner than the simulation graphs(fig. 2 ). 
 
+  </p>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+  <figure style="width: 25vw; margin: 0;">
+    <img src="images/Testresult1.jpg"
+         alt="Breadboarded circuit"
+         style="width: 100%; height: auto;">
+    <figcaption>Fig. 3: Breadboarded circuit</figcaption>
+  </figure>
 
+  <figure style="width: 25vw; margin: 0;">
+    <img src="images/testresult2.jpg"
+         alt="Second test result"
+         style="width: 100%; height: auto;">
+    <figcaption>Fig. 4: Transformer used</figcaption>
+  </figure>
+  <figure style="width: 25vw; margin: 0;">
+    <img src="images/testresult3.jpg"
+         alt="Second test result"
+         style="width: 100%; height: auto;">
+    <figcaption>Fig. 5: oscilloscope results</figcaption>
+  </figure>
 </div>
-
-
   </body>
 </html>
