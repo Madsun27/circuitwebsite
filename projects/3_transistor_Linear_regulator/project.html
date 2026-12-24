@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <body>
+    <h1>3 transistor linear regulator</h1>
+  </body>
+<p>This is the basic regulator design using only 2 transistor</p>
+<figure style="text-align: left; margin: 0;">
+  <img src="images/LTspicebasiclinear regulator schematic.png"
+       alt="Circuit diagram"
+       style="width: 100%; height: auto;">
+  <figcaption>Fig. 1: Circuit diagram</figcaption>
+</figure>
+<p>
+    This circuit is a simpe negative voltage linear regulator.
+    I designed it for generating -5V from a high voltage source.
+    Vref sets the output voltage. Vref could be a zener diode, LED, VBE multiplier(with issues), TL431, or anything
+    that can give a stable output voltage over a temperature and supply voltage range.
+</p>
+<figure style="text-align: left; margin: 0;">
+  <img src="images/PNPregulator.png"
+       alt="these are the transient analysis results for this regulator."
+       style="width: 100%; height: auto;">
+  <figcaption>Fig. 2: Transient analysis results</figcaption>
+</figure>
+<p>
+    These are the transient analysis results for this regulator. The input voltage is 50V and the output voltage is -5V relative to the 50V(45V relative to ground).
+    The load is a 100 ohm resistor. The output voltage is very stable and the ripple is very low.
+    The output voltage is also somewhat stable over a wide range of temperatures.
+</p>
+<p>.step Param RLOAD list 100 1000 10000 100000</p>
+<figure style="text-align: left; margin: 0;">
+  <img src="images/DCsweepResultsPNPregulator.png"
+       alt="these are the transient analysis results for this regulator."
+       style="width: 100%; height: auto;">
+  <figcaption>Fig. 2: Transient analysis results</figcaption>
+</figure>
+</html>
