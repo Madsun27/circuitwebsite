@@ -10,22 +10,24 @@
 </figure>
 
 <br>
-<p> This circuit is a modified version of the astable bjt multivibrator circuit modified so that it could drive a 
+<p> This circuit is a modified version of the astable BJT multivibrator circuit modified so that it could drive a 
   transformer, piezo, or anything that needs AC current. it outputs a very clean square wave. What makes this design unique is that it uses only 4 transistors and the high side is bootstrapped.</p>
 <br>
 <p> these are the simulation graphs. I am using a 10 ohm resistor as a load</p>
   <figure style="width: 25vw; margin: 0;">
       <img src="images/Screenshot from 2026-12-20 00-48-24.png"
           alt="simulation test results"
-          style="width: 200%; height: auto;">
+          style="width: 300%; height: auto;">
       <figcaption>Fig. 2: simulation results</figcaption>
   </figure>
   <p>
-    I did real world tests using a 5V power supply and a transformer which I wound for a load which would be in series with a capacitor.
-    I used a few blue blue box capacitors as seen in fig 2.
+    I did real world tests using a 5V power supply and a transformer that I wound and used as a load 
+    which would be in series with a capacitor that would be sized such that it would be close to resonance.
+    I used a few blue blue box capacitors(fig 2.).
     In these tests i used a transformer as a load with about 8 turns on the primary and i put a bunch of turns on the secondary on a toroid. 
-    you can see the transformer in (fig. 4) The output waveforms on the oscilloscope(fig. 5) looked cleaner than the simulation graphs(fig. 2 ). 
-
+    you can see the transformer in (fig. 4) The output waveforms for Leg A looks
+    cleaner on the oscilloscope(fig. 5) than the simulation graphs(fig. 2). on the secondary you can see that there is a peak to peak voltage of 68V at 56.18khz.
+    I also tested this circuit with asmall piezo disk and it worked wonderfully. 
   </p>
     <div style="display: flex; gap: 12px; flex-wrap: wrap;">
   <figure style="width: 25vw; margin: 0;">
